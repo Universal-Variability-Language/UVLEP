@@ -1,6 +1,6 @@
 # UVL Enhancement Proposals (UVLEPs)
 
-**UVLEPs (UVL Enhancement Proposals)** are the primary mechanism for proposing, discussing, and documenting new features, design decisions, and significant process changes for the **UVL (Unified Variability Language)** ecosystem.
+**UVLEPs (UVL Enhancement Proposals)** are the primary mechanism for proposing, discussing, and documenting new features, design decisions, and significant process changes for the **UVL (Universal Variability Language)** ecosystem.
 
 Each UVLEP is a concise, version-controlled document intended to:
 - Present a clear problem statement or motivation
